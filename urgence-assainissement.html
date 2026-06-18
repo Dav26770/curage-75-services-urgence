@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Urgence assainissement 24h/24 | Curage 75 Services Urgence</title>
+  <meta name="description" content="Urgence assainissement à Paris 24h/24 7j/7 — engorgement, refoulement, inondation. Intervention rapide au 06 52 33 67 70. Curage 75 Services Urgence, Le Marais.">
+  <link rel="canonical" href="https://[DOMAINE]/urgence-assainissement.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14315C">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    body.page-urgence-assainissement .urgency-banner {
+      background: linear-gradient(135deg, #8B1A1A 0%, #B22222 100%);
+      color: var(--c-cream);
+      padding: var(--sp-4) 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    body.page-urgence-assainissement .urgency-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(255,255,255,.08), transparent 60%);
+    }
+    body.page-urgence-assainissement .urgency-banner__inner {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-3) var(--sp-5);
+    }
+    body.page-urgence-assainissement .urgency-banner p {
+      font-weight: 600;
+      font-size: var(--fs-sm);
+      letter-spacing: .03em;
+    }
+    body.page-urgence-assainissement .urgency-banner svg {
+      width: 1.2em;
+      height: 1.2em;
+      vertical-align: -.15em;
+      color: #FFD700;
+      margin-right: .3rem;
+    }
+    body.page-urgence-assainissement .urgency-banner .btn-call {
+      background: var(--c-cream);
+      color: #8B1A1A;
+      font-weight: 700;
+      box-shadow: none;
+    }
+    body.page-urgence-assainissement .urgency-banner .btn-call:hover {
+      background: #fff;
+    }
+    body.page-urgence-assainissement .urgence-type-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      box-shadow: var(--shadow-xs);
+      transition: transform var(--t), box-shadow var(--t), border-color var(--t);
+      position: relative;
+      overflow: hidden;
+    }
+    body.page-urgence-assainissement .urgence-type-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, #B22222, var(--c-gold-500));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--t-slow);
+    }
+    body.page-urgence-assainissement .urgence-type-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+      border-color: var(--line-strong);
+    }
+    body.page-urgence-assainissement .urgence-type-card:hover::before {
+      transform: scaleX(1);
+    }
+    body.page-urgence-assainissement .urgence-type-card .card__icon {
+      background: rgba(178,34,34,.1);
+      color: #B22222;
+    }
+    body.page-urgence-assainissement .big-phone-block {
+      background: var(--c-dark-800);
+      border-radius: var(--radius-xl);
+      padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 4vw, 3rem);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    body.page-urgence-assainissement .big-phone-block::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(178,34,34,.25), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(184,137,59,.22), transparent 45%);
+    }
+    body.page-urgence-assainissement .big-phone-block > * { position: relative; }
+    body.page-urgence-assainissement .big-phone-block .eyebrow { color: var(--c-gold-400); }
+    body.page-urgence-assainissement .big-phone-block .eyebrow::before { background: var(--c-gold-400); }
+    body.page-urgence-assainissement .big-phone-number {
+      display: block;
+      font-family: var(--font-title);
+      font-size: clamp(2.6rem, 7vw, 4.4rem);
+      font-weight: 700;
+      color: var(--c-gold-400);
+      line-height: 1;
+      letter-spacing: -.02em;
+      margin: var(--sp-4) 0;
+      text-decoration: none;
+      transition: color var(--t-fast);
+    }
+    body.page-urgence-assainissement .big-phone-number:hover { color: var(--c-gold-300); }
+    body.page-urgence-assainissement .big-phone-block p {
+      color: var(--c-on-dark-soft);
+      font-size: var(--fs-md);
+      max-width: 48ch;
+      margin: 0 auto var(--sp-6);
+    }
+    body.page-urgence-assainissement .big-phone-block h2 {
+      color: var(--c-cream);
+      margin-bottom: var(--sp-3);
+    }
+    body.page-urgence-assainissement .delay-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .6rem 1.4rem;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(184,137,59,.5);
+      color: var(--c-gold-300);
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      margin-bottom: var(--sp-5);
+    }
+    body.page-urgence-assainissement .delay-badge svg {
+      width: 1.2em;
+      height: 1.2em;
+      color: var(--c-gold-400);
+    }
+    body.page-urgence-assainissement .reassurance-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--sp-3) var(--sp-6);
+      margin-top: var(--sp-6);
+      padding-top: var(--sp-5);
+      border-top: 1px solid rgba(247,242,231,.14);
+    }
+    body.page-urgence-assainissement .reassurance-list li {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      color: var(--c-on-dark-soft);
+      font-size: var(--fs-sm);
+    }
+    body.page-urgence-assainissement .reassurance-list svg {
+      width: 1.2em;
+      height: 1.2em;
+      color: var(--c-gold-400);
+      flex: none;
+    }
+  </style>
+</head>
+<body class="page-urgence-assainissement">
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Curage 75 Services Urgence, accueil">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14315C"/><path d="M16 22h18a8 8 0 0 1 0 16H22" fill="none" stroke="#B8893B" stroke-width="5" stroke-linecap="round"/><circle cx="16" cy="22" r="4" fill="#F7F2E7"/><circle cx="22" cy="38" r="4" fill="#F7F2E7"/><path d="M48 28v22" stroke="#CCA45E" stroke-width="3.5" stroke-linecap="round"/></svg>
+      <span>Curage&nbsp;75<strong> Services Urgence</strong><small>Paris · Le Marais</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="nos-services.html">Services</a>
+      <a href="hydrocurage.html">Hydrocurage</a>
+      <a href="debouchage-canalisation.html">Débouchage</a>
+      <a href="curage-canalisation.html">Curage</a>
+      <a href="urgence-assainissement.html" class="active" aria-current="page">Urgence</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="zones-intervention.html">Zones</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-call" href="tel:0652336770">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        06&nbsp;52&nbsp;33&nbsp;67&nbsp;70
+      </a>
+    </div>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+    <a href="index.html">Accueil</a>
+    <a href="nos-services.html">Services</a>
+    <a href="hydrocurage.html">Hydrocurage</a>
+    <a href="debouchage-canalisation.html">Débouchage</a>
+    <a href="curage-canalisation.html">Curage</a>
+    <a href="urgence-assainissement.html" class="active" aria-current="page">Urgence</a>
+    <a href="tarifs.html">Tarifs</a>
+    <a href="zones-intervention.html">Zones</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary btn-block" href="tel:0652336770">Appeler le 06 52 33 67 70</a>
+    <p class="mobile-nav__contact">13 rue des Rosiers, 75004 Paris · 7j/7</p>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- BANNIERE URGENCE -->
+  <div class="urgency-banner" role="alert">
+    <div class="container urgency-banner__inner">
+      <p>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Intervention d'urgence disponible maintenant — Paris 24h/24 7j/7
+      </p>
+      <a class="btn btn-call" href="tel:0652336770">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        06 52 33 67 70
+      </a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Urgence assainissement</span></li>
+        </ol>
+      </nav>
+      <span class="eyebrow">Disponible 24h/24 · 7j/7</span>
+      <h1 class="gold-trace">Urgence assainissement 24h/24</h1>
+      <p>Engorgement grave, refoulement d'eaux usées, inondation de cave — nous intervenons sur Paris et le Marais en quelques heures, de jour comme de nuit, week-ends et jours fériés inclus.</p>
+    </div>
+  </section>
+
+  <!-- ASSURANCE BANDE -->
+  <div class="assurance">
+    <div class="container">
+      <div class="assurance__grid reveal-stagger">
+        <div class="assurance__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div><b>24h/24 · 7j/7</b><span>Jamais indisponible</span></div>
+        </div>
+        <div class="assurance__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          <div><b>Délai &lt; 2 h</b><span>Sur Paris intramuros</span></div>
+        </div>
+        <div class="assurance__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div><b>Devis clair</b><span>Avant toute intervention</span></div>
+        </div>
+        <div class="assurance__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <div><b>Travail soigné</b><span>Gérant présent sur site</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TYPES D'URGENCES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Situations prises en charge</span>
+        <h2 class="gold-trace">Quelles urgences traitons-nous ?</h2>
+        <p>Toutes les situations qui ne peuvent pas attendre le lendemain. Nous diagnostiquons et résolvons en une seule venue, sans sous-traitance.</p>
+      </div>
+
+      <div class="grid grid-3 reveal-stagger">
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Engorgement total</h3>
+          <p>Evier, WC, baignoire ou colonne collective complètement bouchés. L'eau stagne et le logement devient inutilisable. Intervention rapide par hydrocurage haute pression ou furet motorisé.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>WC bouché sans évacuation</li>
+            <li>Evier ou douche saturée</li>
+            <li>Colonne d'immeuble obstruée</li>
+          </ul>
+        </article>
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.54"/></svg>
+          </div>
+          <h3>Refoulement d'eaux usées</h3>
+          <p>Les eaux noires ou grises remontent dans les sanitaires — signe d'un bouchon en aval ou d'un problème de vanne de non-retour. Risque sanitaire immédiat. Intervention d'urgence obligatoire.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>Remontée dans WC ou baignoire</li>
+            <li>Odeurs de gaz de fermentation</li>
+            <li>Vanne anti-retour défaillante</li>
+          </ul>
+        </article>
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3>Inondation & débordement</h3>
+          <p>Cave inondée, vide-sanitaire noyé, local technique sous eau après une tempête ou une rupture de canalisation. Nous pompons, débouchons et asséchons en urgence pour limiter les dégâts.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>Cave ou sous-sol inondé</li>
+            <li>Canalisation cassée ou percée</li>
+            <li>Débordement de regard</li>
+          </ul>
+        </article>
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          </div>
+          <h3>Odeurs nauséabondes</h3>
+          <p>Des émanations persistantes de sulfure d'hydrogène ou de méthane sont un signal d'alarme : canalisation fissurée, siphon à sec, bouchon partiel en fermentation. À ne pas négliger.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>Odeur d'œuf pourri (H₂S)</li>
+            <li>Siphon de sol à sec</li>
+            <li>Canalisation fissurée en caveau</li>
+          </ul>
+        </article>
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Copropriété & commerce</h3>
+          <p>Bouchon dans la colonne collective, regard saturé, fosse de restaurant ou bac à graisses plein. Nous intervenons pour les syndics, restaurants et hôtels du Marais et de tout Paris.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>Colonne d'immeuble haussmannien</li>
+            <li>Fosse ou bac à graisses</li>
+            <li>Curage préventif de colonne</li>
+          </ul>
+        </article>
+
+        <article class="urgence-type-card" data-tilt>
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>Diagnostic & inspection</h3>
+          <p>Problème récurrent sans origine identifiée ? Nous réalisons une inspection caméra pour localiser fissures, contre-pentes, racines ou corps étrangers et vous remettons un rapport complet.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-3)">
+            <li>Inspection caméra HD</li>
+            <li>Rapport écrit remis après visite</li>
+            <li>Préconisation de travaux</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GROS BLOC TELEPHONE -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="big-phone-block reveal">
+        <span class="eyebrow" style="justify-content:center">Ligne d'urgence directe</span>
+        <h2>Une urgence en ce moment ?</h2>
+        <p>Appelez maintenant — le gérant Elvir Ajdarpasic décroche personnellement et organise l'intervention dans la foulée.</p>
+        <div class="delay-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Délai d'intervention estimé : moins de 2 heures sur Paris
+        </div>
+        <a class="big-phone-number" href="tel:0652336770" aria-label="Appeler le 06 52 33 67 70">
+          06 52 33 67 70
+        </a>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--sp-3)">
+          <a class="btn btn-primary btn-lg" href="tel:0652336770">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler maintenant
+          </a>
+          <a class="btn btn-ghost" href="contact.html">Demander un devis</a>
+        </div>
+        <ul class="reassurance-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Devis avant intervention
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Pas de frais cachés
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Week-ends &amp; jours fériés
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Gérant présent sur site
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETAPES / PROCESS -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Comment ça se passe</span>
+        <h2 class="gold-trace">4 étapes de votre appel à la résolution</h2>
+        <p>Un protocole rodé pour que chaque minute compte — de la prise en charge téléphonique jusqu'à la remise en état de vos canalisations.</p>
+      </div>
+
+      <div class="process reveal-stagger">
+        <div class="process__step">
+          <h3>Appel &amp; diagnostic</h3>
+          <p>Vous décrivez la situation. Nous évaluons le niveau d'urgence et préparons le matériel adapté avant même de partir.</p>
+        </div>
+        <div class="process__step">
+          <h3>Départ immédiat</h3>
+          <p>Le technicien quitte le Marais avec le camion hydrocureur et les équipements nécessaires. Délai estimé communiqué par téléphone.</p>
+        </div>
+        <div class="process__step">
+          <h3>Devis sur place</h3>
+          <p>Après inspection rapide, un devis clair vous est remis oralement et par écrit. Aucun travail sans votre accord.</p>
+        </div>
+        <div class="process__step">
+          <h3>Intervention &amp; contrôle</h3>
+          <p>Débouchage, curage ou pompage selon le cas. Test d'écoulement et vérification visuelle avant départ. Rapport remis si besoin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT IMAGE + TEXTE -->
+  <section class="section">
+    <div class="container">
+      <div class="split split--reverse reveal">
+        <div>
+          <span class="eyebrow">Sur place, en vrai</span>
+          <h2 class="gold-trace">Une équipe qui connaît les canalisations parisiennes</h2>
+          <span class="goldrule"></span>
+          <p class="lede">Les immeubles haussmanniens du centre de Paris ont des contraintes bien particulières : tuyaux en fonte, colonnes verticales étroites, caves voûtées difficiles d'accès. Notre expérience terrain fait la différence.</p>
+          <ul class="ticklist" style="margin-top: var(--sp-5)">
+            <li>Matériel adapté aux vieux immeubles parisiens</li>
+            <li>Hydrocurage haute pression et furet motorisé</li>
+            <li>Inspection caméra pour les cas complexes</li>
+            <li>Coordination possible avec syndics et assurances</li>
+            <li>Rapport d'intervention écrit disponible sur demande</li>
+          </ul>
+          <div style="margin-top:var(--sp-6);display:flex;flex-wrap:wrap;gap:var(--sp-3)">
+            <a class="btn btn-primary" href="tel:0652336770">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              06 52 33 67 70
+            </a>
+            <a class="btn btn-ghost" href="hydrocurage.html">En savoir sur l'hydrocurage</a>
+          </div>
+        </div>
+        <figure class="figure figure--tall figure-frame">
+          <img src="assets/images/intervention.jpg" alt="Technicien Curage 75 en intervention d'urgence assainissement dans un immeuble parisien" loading="lazy" width="600" height="800">
+          <div class="figure__tint"></div>
+          <div class="figure__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Paris 4e · Le Marais
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">En chiffres</span>
+        <h2 class="gold-trace">Une disponibilité sans compromis</h2>
+      </div>
+      <div class="stats reveal-stagger">
+        <div class="stat">
+          <div class="stat__num"><span data-count="24">0</span><span class="suffix">h</span></div>
+          <div class="stat__label">Disponibilité quotidienne</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="7">0</span><span class="suffix">j/7</span></div>
+          <div class="stat__label">Week-ends &amp; jours fériés</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">&lt;&nbsp;<span data-count="2">0</span><span class="suffix">h</span></div>
+          <div class="stat__label">Délai moyen d'intervention Paris</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="100">0</span><span class="suffix">%</span></div>
+          <div class="stat__label">Devis remis avant intervention</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Témoignages</span>
+        <h2 class="gold-trace">Ils nous ont appelés en urgence</h2>
+        <p>Des Parisiens et des professionnels qui ont pu compter sur nous au moment critique.</p>
+      </div>
+
+      <div class="reviews reveal-stagger">
+
+        <article class="review" data-tilt>
+          <div class="review__stars" aria-label="5 étoiles">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p>« Dimanche à 23h, cave inondée suite à un refoulement. Elvir a décroché immédiatement et était là en moins d'1h30. Travail rapide et propre. Je recommande sans hésiter. »</p>
+          <footer>
+            <div class="review__avatar" aria-hidden="true">SC</div>
+            <div class="review__who">
+              <b>Sophie C.</b>
+              <span>Propriétaire, Paris 4e</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review" data-tilt>
+          <div class="review__stars" aria-label="5 étoiles">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p>« Refoulement dans les WC de notre restaurant un vendredi soir. Curage 75 est intervenu en urgence, service impeccable, devis honnête. Ils gèrent désormais notre contrat de curage préventif. »</p>
+          <footer>
+            <div class="review__avatar" aria-hidden="true">MH</div>
+            <div class="review__who">
+              <b>Marc H.</b>
+              <span>Restaurateur, Paris 3e</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review" data-tilt>
+          <div class="review__stars" aria-label="5 étoiles">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p>« Syndic d'un immeuble rue de Bretagne. Colonne principale bouchée, 8 appartements impactés. Intervention le soir-même, coordination parfaite avec les résidents. Très professionnel. »</p>
+          <footer>
+            <div class="review__avatar" aria-hidden="true">PD</div>
+            <div class="review__who">
+              <b>Pierre D.</b>
+              <span>Syndic de copropriété, Paris 3e</span>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIF URGENCE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Transparence tarifaire</span>
+        <h2 class="gold-trace">Des tarifs d'urgence clairs</h2>
+        <p>Aucune mauvaise surprise : le devis est remis et accepté avant toute intervention. Les prix ci-dessous sont des fourchettes indicatives.</p>
+      </div>
+
+      <div class="reveal" style="overflow-x:auto">
+        <table class="pricing-table">
+          <caption>Tarifs indicatifs HT — devis précis remis sur place après diagnostic. Majoration nuit (22h–6h) et jours fériés applicable.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Prestation d'urgence</th>
+              <th scope="col">Délai</th>
+              <th scope="col">Tarif indicatif</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Débouchage WC / évier (urgence jour)</td>
+              <td>&lt; 2 h</td>
+              <td class="price">Sur devis <small>après diagnostic</small></td>
+            </tr>
+            <tr>
+              <td>Débouchage colonne collective</td>
+              <td>&lt; 3 h</td>
+              <td class="price">Sur devis <small>selon complexité</small></td>
+            </tr>
+            <tr>
+              <td>Hydrocurage haute pression urgence</td>
+              <td>&lt; 2 h</td>
+              <td class="price">Sur devis <small>après diagnostic</small></td>
+            </tr>
+            <tr>
+              <td>Pompage cave / sous-sol inondé</td>
+              <td>&lt; 2 h</td>
+              <td class="price">Sur devis <small>selon volume</small></td>
+            </tr>
+            <tr>
+              <td>Inspection caméra + rapport écrit</td>
+              <td>Sur RDV urgent</td>
+              <td class="price">Sur devis <small>rapport inclus</small></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:var(--sp-5);font-size:var(--fs-sm);color:var(--c-ink-muted)">
+        Pour connaître le tarif exact applicable à votre situation, appelez le <a href="tel:0652336770" style="color:var(--c-primary);font-weight:600">06 52 33 67 70</a> ou consultez notre <a href="tarifs.html" style="color:var(--c-primary);font-weight:600">page tarifs</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--cream">
+    <div class="container container-narrow">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2 class="gold-trace">Tout ce que vous devez savoir en urgence</h2>
+      </div>
+
+      <div class="faq reveal-stagger">
+
+        <details>
+          <summary>Intervenez-vous vraiment la nuit et le week-end ?</summary>
+          <div class="faq__body">
+            <p>Oui, 24h/24 et 7j/7, nuits, week-ends et jours fériés inclus. Le gérant Elvir Ajdarpasic est joignable directement au <a href="tel:0652336770">06 52 33 67 70</a>. Aucun répondeur : un humain décroche à chaque appel. Une majoration tarifaire peut s'appliquer en dehors des horaires normaux (22h–6h et jours fériés), elle est toujours mentionnée dans le devis avant intervention.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quel est le délai réel d'intervention à Paris ?</summary>
+          <div class="faq__body">
+            <p>Sur Paris intramuros, notre délai moyen est inférieur à 2 heures. Depuis notre base du Marais (Paris 4e), nous atteignons rapidement tous les arrondissements. Le délai précis vous est communiqué au moment de l'appel en fonction de notre position et du trafic. Pour les zones périphériques comme certains quartiers du 19e ou du 20e, comptez plutôt 2 à 3 heures.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Que faire en attendant votre arrivée lors d'un refoulement ?</summary>
+          <div class="faq__body">
+            <p>Ne faites couler aucune eau (robinets, WC, lave-linge, lave-vaisselle) tant que le refoulement n'est pas réglé — chaque litre aggrave la situation. Isolez si possible la zone touchée, protégez les revêtements et aérez pour limiter les odeurs. En cas de cave inondée, ne descendez pas si des équipements électriques sont présents sous l'eau. Notre technicien prend en charge le diagnostic dès son arrivée.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Puis-je obtenir un document pour mon assurance habitation ?</summary>
+          <div class="faq__body">
+            <p>Absolument. Nous remettons un rapport d'intervention écrit mentionnant la nature de la panne, les travaux réalisés et les matériaux utilisés. Ce document est accepté par la plupart des assurances pour la déclaration de sinistre « dégât des eaux ». Demandez-le au technicien au moment de l'intervention ou contactez-nous via la page <a href="contact.html">contact</a>.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAILLAGE INTERNE / AUTRES SERVICES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow">Nos autres prestations</span>
+        <h2 class="gold-trace">Au-delà de l'urgence</h2>
+        <p>Pour l'entretien préventif, l'inspection ou le curage planifié de vos canalisations.</p>
+      </div>
+
+      <div class="grid grid-3 reveal-stagger">
+
+        <a href="hydrocurage.html" class="card card--feature">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3>Hydrocurage</h3>
+          <p>Nettoyage haute pression de vos canalisations — en préventif ou curatif, pour particuliers et professionnels.</p>
+          <span class="card__link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+
+        <a href="debouchage-canalisation.html" class="card card--feature">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.54"/></svg>
+          </div>
+          <h3>Débouchage canalisation</h3>
+          <p>Furet motorisé, ventouse professionnelle et inspection pour tous types de bouchons — résidentiels ou commerciaux.</p>
+          <span class="card__link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+
+        <a href="curage-canalisation.html" class="card card--feature">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          </div>
+          <h3>Curage canalisation</h3>
+          <p>Curage complet de colonnes, drains et réseaux d'assainissement — contrats d'entretien pour copropriétés et syndics.</p>
+          <span class="card__link">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </a>
+
+      </div>
+
+      <div style="margin-top:var(--sp-6);text-align:center" class="reveal">
+        <a class="btn btn-ghost" href="nos-services.html">Tous nos services</a>
+        <a class="btn btn-ghost" href="zones-intervention.html" style="margin-left:var(--sp-3)">Zones d'intervention</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANDE FINALE -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="eyebrow" style="justify-content:center;color:var(--c-gold-400)">Urgence maintenant ?</span>
+        <h2>Ne perdez pas une minute de plus</h2>
+        <p>Chaque heure compte face à un refoulement ou une inondation. Appelez directement — pas de standard, pas d'attente.</p>
+        <a class="cta-phone" href="tel:0652336770" aria-label="Appeler le 06 52 33 67 70">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          06 52 33 67 70
+        </a>
+        <div class="cta-band__actions">
+          <a class="btn btn-primary btn-lg" href="tel:0652336770">Appeler maintenant</a>
+          <a class="btn btn-ghost btn-lg" href="contact.html">Envoyer un message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html" aria-label="Curage 75 Services Urgence, accueil">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1C4274"/><path d="M16 22h18a8 8 0 0 1 0 16H22" fill="none" stroke="#B8893B" stroke-width="5" stroke-linecap="round"/><circle cx="16" cy="22" r="4" fill="#F7F2E7"/><circle cx="22" cy="38" r="4" fill="#F7F2E7"/><path d="M48 28v22" stroke="#CCA45E" stroke-width="3.5" stroke-linecap="round"/></svg>
+          <span>Curage 75<strong> Services Urgence</strong><small>Paris · Le Marais</small></span>
+        </a>
+        <p>Curage, hydrocurage et débouchage de canalisations à Paris (75). Intervention d'urgence 7j/7, devis clair et travail soigné.</p>
+        <p class="footer-siret">SIRET&nbsp;: 452 597 016 00032</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Services">
+        <h4>Services</h4>
+        <div class="footer-nav">
+          <a href="nos-services.html">Tous nos services</a>
+          <a href="hydrocurage.html">Hydrocurage</a>
+          <a href="debouchage-canalisation.html">Débouchage canalisation</a>
+          <a href="curage-canalisation.html">Curage canalisation</a>
+          <a href="urgence-assainissement.html">Urgence assainissement</a>
+        </div>
+      </nav>
+
+      <nav class="footer-col" aria-label="Informations">
+        <h4>Informations</h4>
+        <div class="footer-nav">
+          <a href="index.html">Accueil</a>
+          <a href="tarifs.html">Tarifs</a>
+          <a href="zones-intervention.html">Zones d'intervention</a>
+          <a href="contact.html">Contact</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+        </div>
+      </nav>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:0652336770">06 52 33 67 70</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 13 rue des Rosiers, 75004 Paris</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> <a href="mailto:[EMAIL]">[EMAIL]</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Disponible 7j/7</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Curage 75 Services Urgence — Responsable de publication : Elvir Ajdarpasic.</p>
+      <p class="legal-links"><a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- BARRE STICKY MOBILE -->
+<div class="callbar" aria-label="Actions rapides">
+  <a class="btn btn-primary" href="tel:0652336770">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Appeler
+  </a>
+  <a class="btn btn-ghost" style="background:var(--c-cream);color:var(--c-primary);border-color:var(--c-cream)" href="contact.html">Devis</a>
+</div>
+
+<!-- JSON-LD LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Curage 75 Services Urgence",
+  "image": "https://[DOMAINE]/assets/images/hero.jpg",
+  "url": "https://[DOMAINE]",
+  "telephone": "+33652336770",
+  "email": "[EMAIL]",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "13 rue des Rosiers",
+    "addressLocality": "Paris",
+    "postalCode": "75004",
+    "addressCountry": "FR"
+  },
+  "areaServed": { "@type": "City", "name": "Paris" },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+
+</body>
+</html>
